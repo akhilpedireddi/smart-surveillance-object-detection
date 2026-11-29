@@ -2,6 +2,8 @@
 
 A Flask-based smart surveillance project using a browser dashboard, Python, OpenCV, Pillow, and NumPy.
 
+The deployment uses Python 3.13 (pinned in `.python-version`) for compatible binary wheels.
+
 ## Features
 
 - Live webcam monitoring
